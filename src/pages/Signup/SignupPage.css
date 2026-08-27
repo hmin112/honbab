@@ -1,0 +1,207 @@
+/* ═══ FormScrollContainer : padding 16 24 32, gap 20 ═════ */
+.signup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 100%;
+  padding: 16px 24px calc(32px + env(safe-area-inset-bottom));
+  gap: 20px;
+}
+
+.signup__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 4px;
+}
+
+.signup__title {
+  align-self: stretch;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 28px;
+  color: var(--c-text);
+}
+
+.signup__desc {
+  align-self: stretch;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 19px;
+  color: #7a7a7a;
+}
+
+/* ── 성별 토글 ──────────────────────────────────────────── */
+.signup__gender {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 12px;
+}
+
+.signup__gender-btn {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: 1 1 0;
+  gap: 8px;
+  height: 52px;
+  background: var(--c-white);
+  border: 1.5px solid var(--c-border);
+  border-radius: 16px;
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 19px;
+  color: #7a7a7a;
+}
+
+.signup__gender-btn--active {
+  background: var(--c-primary-soft);
+  border: 1.8px solid var(--c-primary);
+  box-shadow: var(--sh-card);
+  font-weight: 800;
+  color: var(--c-primary);
+}
+
+.signup__gender-emoji {
+  font-family: var(--f-body);
+  font-size: 20px;
+  line-height: 24px;
+}
+
+/* ── 선호 지역 버튼 ─────────────────────────────────────── */
+.signup__location {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+  height: 52px;
+  padding: 0 16px;
+  background: var(--c-white);
+  border: 1.5px solid var(--c-border);
+  border-radius: 16px;
+}
+
+.signup__location-value {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+/* ── CTA ────────────────────────────────────────────────── */
+.signup__cta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-top: 12px;
+}
+
+.signup__submit {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  height: 54px;
+  background: var(--c-primary-grad);
+  box-shadow: var(--sh-btn-primary);
+  border-radius: 20px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--c-white);
+}
+
+.signup__submit:disabled {
+  background: var(--c-border);
+  box-shadow: none;
+  color: var(--c-text-disabled);
+  cursor: not-allowed;
+}
+
+/* ═══ 선호 지역 선택 시트 ═══════════════════════════════════ */
+.signup__region-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.38);
+}
+
+.signup__region-sheet {
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-height: 70%;
+  padding: 12px 24px calc(20px + env(safe-area-inset-bottom));
+  background: var(--c-white);
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.14);
+  border-radius: 28px 28px 0 0;
+  overflow-y: auto;
+}
+
+.signup__region-handle {
+  flex: none;
+  width: 36px;
+  height: 4px;
+  background: #e0d8d4;
+  border-radius: 2px;
+}
+
+.signup__region-title {
+  align-self: flex-start;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--c-text);
+}
+
+.signup__region-list {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
+
+.signup__region-item {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 14px 4px;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--c-text);
+  border-bottom: 0.604641px solid var(--c-border);
+}
+
+.signup__region-item--active {
+  color: var(--c-primary);
+  font-weight: 800;
+}

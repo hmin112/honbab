@@ -1,0 +1,299 @@
+/* ═══ 헤더 : padding 52 16 12, border-bottom ═════════════ */
+.chat__header {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex: none;
+  width: 100%;
+  padding: max(24px, env(safe-area-inset-top)) 16px 12px;
+  background: var(--c-white);
+  border-bottom: 0.604641px solid var(--c-border);
+}
+
+.chat__header-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-self: stretch;
+  gap: 10px;
+}
+
+.chat__back {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  background: var(--c-primary-soft);
+  border-radius: 18px;
+  font-size: 16px;
+  color: var(--c-primary);
+}
+
+.chat__avatar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 39.99px;
+  height: 39.99px;
+  background: var(--c-primary-grad);
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.chat__peer {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.chat__peer-name {
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--c-text);
+}
+
+.chat__peer-status {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+  color: #4caf50;
+}
+
+.chat__topic-btn {
+  flex: none;
+  padding: 5px 10px;
+  background: var(--c-primary-soft);
+  border-radius: 12px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 16px;
+  text-align: center;
+  color: var(--c-primary);
+  white-space: nowrap;
+}
+
+.chat__topic-btn--active {
+  background: var(--c-primary);
+  color: var(--c-white);
+}
+
+.chat__meeting-strip {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-self: stretch;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 7px 12px;
+  background: var(--c-primary-soft);
+  border-radius: 12px;
+}
+
+.chat__meeting-strip span:last-child {
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-primary);
+}
+
+/* ═══ 아이스브레이커 카드 ══════════════════════════════════ */
+.chat__icebreaker-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 14px 0;
+}
+
+.chat__icebreaker {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #fff0eb 0%, #ffd6c8 100%);
+  border: 0.604641px solid rgba(255, 107, 74, 0.2);
+  border-radius: 16px;
+}
+
+.chat__icebreaker-title {
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-primary);
+}
+
+.chat__icebreaker-question {
+  margin-top: 5px;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--c-text);
+}
+
+.chat__icebreaker-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.chat__icebreaker-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1 1 auto;
+  padding: 6px;
+  background: var(--c-primary);
+  border-radius: 10px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 16px;
+  text-align: center;
+  color: var(--c-white);
+  white-space: nowrap;
+}
+
+.chat__icebreaker-btn--secondary {
+  flex: none;
+  padding: 6px 10px;
+  background: var(--c-white);
+  color: var(--c-primary);
+}
+
+/* ═══ 메시지 목록 ═════════════════════════════════════════ */
+.chat__messages {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 12px 14px;
+  gap: 8px;
+}
+
+.chat__date-divider {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-self: stretch;
+}
+
+.chat__date-pill {
+  padding: 3px 10px;
+  background: var(--c-border);
+  border-radius: 10px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 15px;
+  color: var(--c-text-muted);
+}
+
+.chat__msg-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 6px;
+  max-width: 85%;
+}
+
+.chat__msg-row--out {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.chat__msg-avatar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  background: var(--c-primary-grad);
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.chat__bubble {
+  box-sizing: border-box;
+  padding: 10px 14px;
+  background: var(--c-white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 18px 18px 18px 4px;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.chat__msg-row--out .chat__bubble {
+  background: var(--c-primary);
+  border-radius: 18px 18px 4px 18px;
+  color: var(--c-white);
+}
+
+/* ═══ 입력창 ═══════════════════════════════════════════ */
+.chat__composer {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-self: stretch;
+  flex: none;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px calc(24px + env(safe-area-inset-bottom));
+  background: var(--c-white);
+  border-top: 0.604641px solid var(--c-border);
+}
+
+.chat__composer input {
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 41.99px;
+  padding: 10px 14px;
+  background: var(--c-bg);
+  border: 1.20928px solid var(--c-border);
+  border-radius: 16px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--c-text);
+}
+
+.chat__composer input::placeholder {
+  color: rgba(26, 26, 26, 0.5);
+}
+
+.chat__send {
+  flex: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 41.99px;
+  height: 41.99px;
+  background: var(--c-border);
+  border-radius: 14px;
+  font-size: 18px;
+}

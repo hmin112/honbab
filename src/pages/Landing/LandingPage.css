@@ -1,0 +1,288 @@
+/* ═══ Header (Brand) : 390 x 56 ══════════════════════════ */
+.landing__header {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+  flex: none;
+  width: 100%;
+  min-height: 56px;
+  padding: max(16px, env(safe-area-inset-top)) 24px 0;
+}
+
+.landing__brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+/* LogoMini : 32x32 */
+.landing__logo {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: var(--c-primary-grad);
+  border-radius: 10px;
+}
+
+.landing__logo-emoji {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #000000;
+}
+
+.landing__brand-name {
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 23px;
+  color: var(--c-text);
+}
+
+/* ═══ ScrollContainer ═════════════════════════════════════ */
+.landing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 100%;
+  padding: 12px 22px 24px;
+  gap: 20px;
+}
+
+/* ── HeroCard : 346 x 181 ──────────────────────────────── */
+.landing__hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 20px;
+  background: var(--c-white);
+  box-shadow: var(--sh-card);
+  border-radius: 24px;
+}
+
+/* IntroTag */
+.landing__tag {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex: none;
+  padding: 4px 10px;
+  background: var(--c-primary-soft);
+  border-radius: 100px;
+}
+
+.landing__tag span {
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--c-primary);
+  white-space: nowrap;
+}
+
+.landing__hero-title {
+  align-self: stretch;
+  margin-top: 12px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 30px;
+  color: var(--c-text);
+}
+
+.landing__hero-desc {
+  align-self: stretch;
+  margin-top: 8px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  color: #7a7a7a;
+}
+
+/* ── StatsRow : gap 10 ─────────────────────────────────── */
+.landing__stats {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 10px;
+}
+
+/* StatCard : 168 x 78 */
+.landing__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  padding: 12px 10px;
+  background: var(--c-primary-soft);
+  border-radius: 16px;
+}
+
+.landing__stat-emoji {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27px;
+  color: #000000;
+}
+
+.landing__stat-value {
+  margin-top: 2px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--c-primary);
+}
+
+.landing__stat-label {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 14px;
+  color: var(--c-text-muted);
+}
+
+/* ── FeatureSection : gap 12 ───────────────────────────── */
+.landing__features {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 12px;
+}
+
+.landing__features-title {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--c-text);
+}
+
+/* FeatureCard : 346 x 84 */
+.landing__feature {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-self: stretch;
+  gap: 14px;
+  padding: 18px;
+  background: var(--c-white);
+  border: 1px solid var(--c-border);
+  border-radius: 20px;
+}
+
+/* IconBox : 48x48 */
+.landing__feature-icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  background: var(--c-primary-soft);
+  border-radius: 14px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 33px;
+  color: #000000;
+}
+
+.landing__feature-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.landing__feature-title {
+  align-self: stretch;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 19px;
+  color: var(--c-text);
+}
+
+.landing__feature-desc {
+  align-self: stretch;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 15px;
+  color: #7a7a7a;
+}
+
+/* ── BottomActions : gap 16 (padding-top 12) ───────────── */
+.landing__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex: 1 1 auto;
+  justify-content: flex-end;
+  gap: 16px;
+  padding-top: 12px;
+}
+
+/* SubmitButton : 346 x 54 */
+.landing__submit {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  height: 54px;
+  background: var(--c-primary-grad);
+  box-shadow: var(--sh-btn-primary);
+  border-radius: 20px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--c-white);
+}
+
+/* LoginLink */
+.landing__login-link {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 6px;
+}
+
+.landing__login-link span {
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 18px;
+  color: #7a7a7a;
+}
+
+.landing__login-link button {
+  font-family: var(--f-body);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--c-primary);
+}

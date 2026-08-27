@@ -1,0 +1,76 @@
+/* BottomNav — 높이는 내용물(패딩+버튼)에 맞춰 자동 결정 */
+.bnav {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  align-self: stretch;
+  flex: none;
+  z-index: 1;
+  width: 100%;
+  /* 홈 인디케이터가 있는 기기에서는 하단 여백만 확보 */
+  padding: 2px 0 calc(2px + env(safe-area-inset-bottom));
+  background: var(--c-white);
+  border-top: 0.604641px solid var(--c-border);
+}
+
+/* Button */
+.bnav__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  padding: 2px 0;
+  gap: 2px;
+}
+
+.bnav__icon-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+/* 🏠 💬 🗂️ */
+.bnav__icon {
+  width: 22px;
+  height: 33px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 33px;
+  text-align: center;
+  color: #000000;
+}
+
+.bnav__badge {
+  position: absolute;
+  top: -2px;
+  right: -8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  background: var(--c-primary);
+  border: 1.5px solid var(--c-white);
+  border-radius: 8px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 9px;
+  line-height: 1;
+  color: var(--c-white);
+}
+
+/* 홈 / 채팅 / 보관함 */
+.bnav__label {
+  height: 15px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+  color: var(--c-text-disabled);
+}
+
+.bnav__btn--active .bnav__label {
+  color: var(--c-primary);
+}

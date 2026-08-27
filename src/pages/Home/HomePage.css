@@ -1,0 +1,410 @@
+/* ═══ HomeScreen ═══════════════════════════════════════════
+   Container : padding 56px 22px 24px / 내부 컨텐츠 폭 346px
+   ═════════════════════════════════════════════════════════ */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 100%;
+  /* 상단 노치 대응 (기본 56px 유지) */
+  padding: max(56px, calc(env(safe-area-inset-top) + 12px)) 22px 24px;
+}
+
+/* ── [0] 헤더 : 346.01 x 52 ─────────────────────────────── */
+.home__header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  align-self: stretch;
+  height: 52px;
+}
+
+/* 로고 박스 52x52 */
+.home__logo {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  background: var(--c-primary-grad);
+  box-shadow: var(--sh-logo);
+  border-radius: 16px;
+}
+
+/* 🍱 */
+.home__logo-emoji {
+  width: 26px;
+  height: 39px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 39px;
+  color: #000000;
+}
+
+.home__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 44px;
+}
+
+/* 랜덤 밥친구 */
+.home__brand-title {
+  height: 27px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 26px;
+  color: var(--c-text);
+  white-space: nowrap;
+}
+
+/* 혼밥은 이제 그만! 🙌 */
+.home__brand-sub {
+  height: 17px;
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-primary);
+  white-space: nowrap;
+}
+
+/* ── [1] 인트로 카드 : 346.02 x 122 (margin-top 22) ─────── */
+.home__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 22px;
+  padding: 20px;
+  background: var(--c-white);
+  box-shadow: var(--sh-card);
+  border-radius: 24px;
+}
+
+/* 오늘 어떻게 밥친구를 찾을까요? (2줄 랩) */
+.home__intro-title {
+  max-width: 200px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--c-text);
+}
+
+/* 두 가지 방법으로 취향에 맞는 밥친구를 만나보세요. */
+.home__intro-desc {
+  margin-top: 6px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 19px;
+  color: var(--c-text-muted);
+}
+
+/* ── [2] 액션 버튼 2종 (margin-top 14, gap 12) ──────────── */
+.home__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  margin-top: 14px;
+}
+
+.home__action {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  align-self: stretch;
+  padding: 18px 20px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+/* 취향으로 랜덤 매칭 (Primary) */
+.home__action--primary {
+  min-height: 83.99px;
+  background: var(--c-primary-grad);
+  box-shadow: var(--sh-btn-primary);
+}
+
+/* 음식점에서 밥친구 찾기 (Outline) */
+.home__action--outline {
+  min-height: 87.62px;
+  background: var(--c-white);
+  border: 1.81392px solid var(--c-primary);
+  box-shadow: var(--sh-btn-outline);
+}
+
+/* 아이콘 박스 47.99 x 47.99 */
+.home__action-icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 47.99px;
+  height: 47.99px;
+  border-radius: 14px;
+}
+
+.home__action--primary .home__action-icon {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.home__action--outline .home__action-icon {
+  background: var(--c-primary-soft);
+}
+
+/* 🎲 📍 */
+.home__action-emoji {
+  width: 24px;
+  height: 36px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 36px;
+  color: #000000;
+}
+
+.home__action-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 43px;
+}
+
+.home__action-title {
+  height: 23px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.home__action-desc {
+  margin-top: 3px;
+  height: 17px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+/* › */
+.home__action-arrow {
+  flex: none;
+  width: 5px;
+  height: 24px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.home__action--primary .home__action-title {
+  color: var(--c-white);
+}
+
+.home__action--primary .home__action-desc,
+.home__action--primary .home__action-arrow {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.home__action--outline .home__action-title,
+.home__action--outline .home__action-arrow {
+  color: var(--c-primary);
+}
+
+.home__action--outline .home__action-desc {
+  color: var(--c-text-muted);
+}
+
+/* ── [3] 통계 2칸 (margin-top 20, gap 10) ───────────────── */
+.home__stats {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  align-self: stretch;
+  margin-top: 20px;
+}
+
+/* 168 x 92 */
+.home__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  height: 92px;
+  padding: 12px 10px;
+  background: var(--c-primary-soft);
+  border-radius: 16px;
+}
+
+/* 👥 🍽️ */
+.home__stat-emoji {
+  height: 30px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+  color: #000000;
+}
+
+/* 2,847 / 12,560 */
+.home__stat-value {
+  margin-top: 2px;
+  height: 21px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+  color: var(--c-primary);
+}
+
+/* 오늘의 밥친구 / 총 만남 */
+.home__stat-label {
+  height: 15px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+  color: var(--c-text-muted);
+}
+
+/* ── [4] 인기 장소 카드 : 346.02 x 168.6 (margin-top 18) ── */
+.home__popular {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 18px;
+  padding: 16px;
+  background: var(--c-white);
+  box-shadow: var(--sh-card-soft);
+  border-radius: 20px;
+}
+
+/* 🔥 지금 인기 밥친구 장소 */
+.home__popular-title {
+  height: 20px;
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.home__popular-list {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  margin-top: 10px;
+}
+
+/* 리스트 아이템 : 314.02 x 53.6 */
+.home__place {
+  align-self: stretch;
+  padding: 8px 0;
+}
+
+.home__place-inner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+/* 마지막 항목을 제외하고 구분선 */
+.home__place:not(:last-child) {
+  border-bottom: 0.604641px solid var(--c-border);
+}
+
+/* 🍣 🍜 */
+.home__place-emoji {
+  flex: none;
+  width: 22px;
+  height: 33px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 33px;
+  color: #000000;
+}
+
+.home__place-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 37px;
+}
+
+/* 스시하루 / 홍콩반점 */
+.home__place-name {
+  height: 20px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+/* 일식·초밥 / 중식·면 */
+.home__place-cat {
+  height: 17px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-text-muted);
+}
+
+/* 🔥 5명 배지 : 46 x 23 */
+.home__place-badge {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: none;
+  gap: 3px;
+  height: 23px;
+  padding: 3px 8px;
+  background: var(--c-primary-soft);
+  border-radius: 10px;
+}
+
+.home__place-badge-emoji {
+  height: 15px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.home__place-badge-count {
+  height: 17px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-primary);
+  white-space: nowrap;
+}

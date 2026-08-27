@@ -1,0 +1,133 @@
+/* MatchRequestScreen : 중앙 정렬, padding 28 */
+.mrs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 28px;
+}
+
+.mrs__icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 22px;
+  background: var(--c-primary-grad);
+  box-shadow: 0 16px 40px rgba(255, 107, 74, 0.4);
+  border-radius: 28px;
+}
+
+.mrs__icon-emoji {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 66px;
+  color: #000000;
+}
+
+.mrs__title {
+  margin-bottom: 6px;
+  max-width: 200px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 31px;
+  text-align: center;
+  color: var(--c-text);
+}
+
+.mrs__subtitle {
+  margin-bottom: 28px;
+  max-width: 205px;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+  color: var(--c-text-muted);
+}
+
+.mrs__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--c-white);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  border-radius: 24px;
+}
+
+.mrs__row {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  align-self: stretch;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.mrs__row:not(:last-child) {
+  border-bottom: 0.604641px solid var(--c-border);
+}
+
+.mrs__row-emoji {
+  flex: none;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 42px;
+  color: #000000;
+}
+
+.mrs__row-label {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--c-text-muted);
+}
+
+.mrs__row-value {
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--c-text);
+}
+
+.mrs__cta {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  margin-bottom: 10px;
+  height: 54px;
+  background: var(--c-primary-grad);
+  box-shadow: var(--sh-btn-primary);
+  border-radius: 18px;
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: var(--c-white);
+}
+
+.mrs__back-link {
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+  color: var(--c-text-muted);
+}

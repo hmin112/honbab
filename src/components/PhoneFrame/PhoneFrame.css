@@ -1,0 +1,74 @@
+/* ═══ 공통 프레임 ═════════════════════════════════════════
+   기본(폰)   : 뷰포트에 꽉 차게
+   ≥440×900   : Figma 원본 목업(403×874, radius 40 + 그림자)
+   ═══════════════════════════════════════════════════════ */
+
+/* 홈 페이지 / 최상위 프레임 */
+.pf-root {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  max-width: var(--frame-w);
+  height: 100dvh;
+  max-height: var(--frame-h);
+  background: var(--c-white);
+}
+
+/* App : 그라데이션 배경 */
+.pf-app {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background: var(--c-app-grad);
+}
+
+/* Container : 실제 화면 */
+.pf-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  background: var(--c-bg);
+  overflow: hidden;
+}
+
+/* 스크롤과 무관하게 프레임 전체를 덮는 레이어 (모달/바텀시트용) */
+.pf-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+/* 화면 영역 (BottomNav 제외) */
+.pf-screen {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.pf-screen::-webkit-scrollbar {
+  display: none;
+}
+
+/* 목업을 온전히 보여줄 공간이 있을 때만 원본 치수 + 라운드 + 그림자 */
+@media (min-width: 440px) and (min-height: 900px) {
+  .pf-container {
+    width: var(--screen-w);
+    height: 843.99px;
+    box-shadow: var(--sh-frame);
+    border-radius: 40px;
+  }
+}

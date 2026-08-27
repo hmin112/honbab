@@ -1,0 +1,32 @@
+.chip-group {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  align-self: stretch;
+  gap: 8px;
+}
+
+.chip {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  padding: 6px 14px;
+  background: var(--c-primary-soft);
+  border-radius: 20px;
+  font-family: var(--f-body);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--c-primary);
+  white-space: nowrap;
+}
+
+.chip--active {
+  background: var(--c-primary);
+  box-shadow: 0 4px 12px rgba(255, 107, 74, 0.28);
+  color: var(--c-white);
+}
